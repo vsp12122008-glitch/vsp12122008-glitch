@@ -57,13 +57,19 @@ I regularly practice algorithmic problem solving and participate in coding conte
 
 <p align="center">
   <a href="https://leetcode.com/u/KFft3pYArl/">
-    <img src="https://leetcard.jacoblin.cool/KFft3pYArl?ext=heatmap&theme=dark" alt="LeetCode Stats & Heatmap" />
+    <img src="https://leetcard.jacoblin.cool/KFft3pYArl?ext=contest&theme=dark" alt="LeetCode Contest Rating Graph" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://codeforces.com/profile/Vaishnavi12__">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Vaishnavi12__&theme=tokyonight" alt="Codeforces Stats" />
+    <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=Vaishnavi12__&theme=tokyonight" alt="Codeforces Rating Graph" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.codechef.com/users/vaishnavi_1223">
+    <img src="assets/codechef.svg" alt="CodeChef Rating Graph" />
   </a>
 </p>
 
