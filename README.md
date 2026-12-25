@@ -1,45 +1,88 @@
-<h1 align="center">Hi 👋, I’m Vaishnavi Patil</h1>
+<h1 align="center">Hi, I'm Vaishnavi Patil 👋</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=420&lines=Electrical+Engineering+%40+IIT+Roorkee;Learning+DSA+%F0%9F%9A%80;Aspiring+Software+Engineer" alt="typing intro">
+  <strong>Electrical Engineering Undergraduate @ IIT Roorkee &nbsp;|&nbsp; Aspiring Software Engineer</strong>
 </p>
 
 <p align="center">
-  <a href="mailto:vaishnavi_sp@ee.iitr.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/vaishnavi-patil-001263414/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=580&lines=Electrical+Engineering+%40+IIT+Roorkee+(Batch+of+2030);Data+Structures+%26+Algorithms+Enthusiast;Competitive+Programmer+%7C+C%2B%2B;Building+Strong+Software+Engineering+Fundamentals" alt="Typing SVG" />
 </p>
-
-## 🙋‍♀️ About Me
-
-- 🎓 Electrical Engineering, **IIT Roorkee** (Batch of 2030)
-- 🌱 Currently learning **Data Structures & Algorithms**
-- 🎯 Goal: build a career in **Software Development**
-- 💬 Happy to talk about DSA, problem solving and college life
-
-## 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" alt="C++, Git, GitHub, VS Code">
-
-## 🏆 Coding Profiles
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-Vaishnavi12____-1F8ACB?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Vaishnavi12__)
-[![CodeChef](https://img.shields.io/badge/CodeChef-vaishnavi__1223-5B4638?logo=codechef&logoColor=white)](https://www.codechef.com/users/vaishnavi_1223)
-[![LeetCode](https://img.shields.io/badge/LeetCode-KFft3pYArl-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/KFft3pYArl/)
-
-## 📈 Rating Graphs
 
 <p align="center">
-  <img src="assets/codeforces.svg" alt="Codeforces rating graph" width="100%">
-  <img src="assets/codechef.svg" alt="CodeChef rating graph" width="100%">
-  <img src="assets/leetcode.svg" alt="LeetCode rating graph" width="100%">
+  <a href="mailto:vaishnavi_sp@ee.iitr.ac.in">
+    <img src="https://img.shields.io/badge/Email-vaishnavi__sp%40ee.iitr.ac.in-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/vaishnavi-patil-001263414/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
-## 🔥 GitHub Streak
+---
+
+## 👩‍💻 About Me
+
+I am an Electrical Engineering undergraduate at the **Indian Institute of Technology (IIT) Roorkee** (2026–2030) with a strong interest in **software development**, **algorithmic problem solving**, and **competitive programming**.
+
+- 🎓 **Education:** B.Tech. in Electrical Engineering, **IIT Roorkee** *(Batch of 2030)*
+- 💻 **Core Focus:** Data Structures & Algorithms, Problem Solving, and C++
+- 🌱 **Currently Exploring:** Software development fundamentals, Git workflows, and clean code practices
+- 🎯 **Career Goal:** Software Engineering / Backend & Systems Development
+- 🤝 **Open To:** Technical discussions, collaborative learning, and software engineering opportunities
+
+---
+
+## 🛠️ Technical Skills & Tools
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vsp12122008-glitch&theme=tokyonight" alt="GitHub streak">
+  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" alt="C++, Git, GitHub, VS Code" />
 </p>
 
-<sub><b>Contribution graph</b></sub><br/>
-<img src="https://ghchart.rshah.org/6366f1/vsp12122008-glitch" width="100%"/>
+| Category | Technologies & Focus |
+| :--- | :--- |
+| **Programming Languages** | C++ |
+| **Core Computer Science** | Data Structures & Algorithms, Competitive Programming |
+| **Version Control** | Git, GitHub |
+| **Developer Tools** | VS Code |
 
-</div>
+---
+
+## 🏆 Competitive Programming
+
+I regularly practice algorithmic problem solving and participate in coding contests across major platforms:
+
+<p align="center">
+  <a href="https://codeforces.com/profile/Vaishnavi12__">
+    <img src="https://img.shields.io/badge/Codeforces-Vaishnavi12____-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <a href="https://www.codechef.com/users/vaishnavi_1223">
+    <img src="https://img.shields.io/badge/CodeChef-vaishnavi__1223-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://leetcode.com/u/KFft3pYArl/">
+    <img src="https://img.shields.io/badge/LeetCode-KFft3pYArl-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vsp12122008-glitch&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vsp12122008-glitch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vsp12122008-glitch&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+### 🗓️ Contribution Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6366f1/vsp12122008-glitch" width="95%" alt="GitHub Contribution Graph" />
+</p>
+
+---
+
+<p align="center">
+  <i>Learning consistently. Building thoughtfully. Improving every day.</i>
+</p>
