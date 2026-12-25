@@ -1,59 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240" role="img" aria-label="CodeChef Rating Graph for vaishnavi_1223">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-label="CodeChef Rating Graph for vaishnavi_1223">
   <defs>
-    <linearGradient id="ccLineGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7aa2f7"/>
-      <stop offset="100%" stop-color="#bb9af7"/>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
     </linearGradient>
-    <linearGradient id="ccAreaGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.0"/>
+    <linearGradient id="ccLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
     </linearGradient>
+    <linearGradient id="ccArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="ccGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="640" height="240" rx="10" fill="#1a1b27"/>
+  <rect width="720" height="250" rx="12" fill="url(#ccBg)" stroke="#292e42" stroke-width="1.5"/>
 
   <!-- Header -->
-  <text x="24" y="34" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700">CodeChef Rating Graph</text>
-  <text x="24" y="54" fill="#a9b1d6" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12">Handle: vaishnavi_1223  •  1★  •  Current: 760  •  Highest: 783</text>
+  <circle cx="28" cy="32" r="5" fill="#fbbf24"/>
+  <text x="42" y="37" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700">CodeChef Rating</text>
+  <text x="42" y="55" fill="#e0af68" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">@vaishnavi_1223</text>
 
-  <!-- Horizontal grid lines (Y-axis: 600 to 900) -->
-  <g stroke="#292e42" stroke-width="1" stroke-dasharray="3 3">
-    <line x1="60" y1="75" x2="600" y2="75"/>
-    <line x1="60" y1="115" x2="600" y2="115"/>
-    <line x1="60" y1="155" x2="600" y2="155"/>
-    <line x1="60" y1="195" x2="600" y2="195"/>
+  <!-- KPI Pills -->
+  <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600">
+    <rect x="444" y="20" width="90" height="26" rx="6" fill="#1f2335" stroke="#292e42"/>
+    <text x="489" y="37" fill="#fbbf24" text-anchor="middle">Curr: 760</text>
+
+    <rect x="542" y="20" width="88" height="26" rx="6" fill="#1f2335" stroke="#292e42"/>
+    <text x="586" y="37" fill="#9ece6a" text-anchor="middle">Peak: 783</text>
+
+    <rect x="638" y="20" width="62" height="26" rx="6" fill="#1f2335" stroke="#292e42"/>
+    <text x="669" y="37" fill="#a9b1d6" text-anchor="middle">1★</text>
   </g>
 
-  <!-- Y-axis labels -->
+  <!-- Grid (Y: 600 to 900) -->
+  <g stroke="#292e42" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="68" y1="80" x2="676" y2="80"/>
+    <line x1="68" y1="120" x2="676" y2="120"/>
+    <line x1="68" y1="160" x2="676" y2="160"/>
+    <line x1="68" y1="200" x2="676" y2="200"/>
+  </g>
+
   <g fill="#565f89" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" text-anchor="end">
-    <text x="52" y="79">900</text>
-    <text x="52" y="119">800</text>
-    <text x="52" y="159">700</text>
-    <text x="52" y="199">600</text>
+    <text x="58" y="84">900</text>
+    <text x="58" y="124">800</text>
+    <text x="58" y="164">700</text>
+    <text x="58" y="204">600</text>
   </g>
 
-  <!-- Area fill: y = 195 - ((rating - 600) / 300) * 120 -->
-  <!-- 783 -> y = 195 - (183/300)*120 = 121.8 -->
-  <!-- 760 -> y = 195 - (160/300)*120 = 131.0 -->
-  <polygon points="160,121.8 500,131.0 500,195 160,195" fill="url(#ccAreaGrad)"/>
+  <!-- y = 200 - ((r - 600) / 300) * 120 -->
+  <!-- 783 -> y = 126.8, 760 -> y = 136.0 -->
+  <path d="M 190 126.8 C 310 126.8, 430 136.0, 555 136.0 L 555 200 L 190 200 Z" fill="url(#ccArea)"/>
+  <path d="M 190 126.8 C 310 126.8, 430 136.0, 555 136.0" fill="none" stroke="url(#ccLine)" stroke-width="3.5" stroke-linecap="round" filter="url(#ccGlow)"/>
 
-  <!-- Rating line -->
-  <polyline points="160,121.8 500,131.0" fill="none" stroke="url(#ccLineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Points -->
+  <circle cx="190" cy="126.8" r="5.5" fill="#f59e0b" stroke="#16161e" stroke-width="2.5"/>
+  <circle cx="555" cy="136.0" r="5.5" fill="#fbbf24" stroke="#16161e" stroke-width="2.5"/>
 
-  <!-- Data points -->
-  <circle cx="160" cy="121.8" r="5" fill="#7aa2f7" stroke="#1a1b27" stroke-width="2"/>
-  <circle cx="500" cy="131.0" r="5" fill="#bb9af7" stroke="#1a1b27" stroke-width="2"/>
-
-  <!-- Point value labels -->
-  <g fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" text-anchor="middle">
-    <text x="160" y="110">783</text>
-    <text x="500" y="119">760</text>
+  <!-- Value Labels -->
+  <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="700" text-anchor="middle">
+    <text x="190" y="113" fill="#c0caf5">783</text>
+    <text x="555" y="122" fill="#e0af68">760</text>
   </g>
 
-  <!-- X-axis contest labels -->
+  <!-- X-axis Labels -->
   <g fill="#737aa2" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" text-anchor="middle">
-    <text x="160" y="216">START260D (2026-10-14)</text>
-    <text x="500" y="216">START268D (2026-12-09)</text>
+    <text x="190" y="224">START260D (Oct 2026)</text>
+    <text x="555" y="224">START268D (Dec 2026)</text>
   </g>
 </svg>
