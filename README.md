@@ -50,9 +50,6 @@ I regularly practice algorithmic problem solving and participate in coding conte
   <a href="https://www.codechef.com/users/vaishnavi_1223">
     <img src="https://img.shields.io/badge/CodeChef-vaishnavi__1223-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
   </a>
-  <a href="https://leetcode.com/u/KFft3pYArl/">
-    <img src="https://img.shields.io/badge/LeetCode-KFft3pYArl-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
 </p>
 
 <p align="center">
@@ -64,12 +61,6 @@ I regularly practice algorithmic problem solving and participate in coding conte
 <p align="center">
   <a href="https://www.codechef.com/users/vaishnavi_1223">
     <img src="assets/codechef.svg" width="85%" alt="CodeChef Rating Graph" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/KFft3pYArl/">
-    <img src="assets/leetcode.svg" width="85%" alt="LeetCode Contest Rating Graph" />
   </a>
 </p>
 
