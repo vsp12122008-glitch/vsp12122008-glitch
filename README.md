@@ -56,20 +56,20 @@ I regularly practice algorithmic problem solving and participate in coding conte
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/KFft3pYArl/">
-    <img src="https://leetcard.jacoblin.cool/KFft3pYArl?ext=contest&theme=dark" alt="LeetCode Contest Rating Graph" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://codeforces.com/profile/Vaishnavi12__">
-    <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=Vaishnavi12__&theme=tokyonight" alt="Codeforces Rating Graph" />
+    <img src="assets/codeforces.svg" width="85%" alt="Codeforces Rating Graph" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.codechef.com/users/vaishnavi_1223">
-    <img src="assets/codechef.svg" alt="CodeChef Rating Graph" />
+    <img src="assets/codechef.svg" width="85%" alt="CodeChef Rating Graph" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/KFft3pYArl/">
+    <img src="assets/leetcode.svg" width="85%" alt="LeetCode Contest Rating Graph" />
   </a>
 </p>
 
