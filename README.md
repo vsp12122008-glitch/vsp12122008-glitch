@@ -37,13 +37,6 @@ I am an Electrical Engineering undergraduate at the **Indian Institute of Techno
   <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" alt="C++, Git, GitHub, VS Code" />
 </p>
 
-| Category | Technologies & Focus |
-| :--- | :--- |
-| **Programming Languages** | C++ |
-| **Core Computer Science** | Data Structures & Algorithms, Competitive Programming |
-| **Version Control** | Git, GitHub |
-| **Developer Tools** | VS Code |
-
 ---
 
 ## 🏆 Competitive Programming
@@ -59,6 +52,18 @@ I regularly practice algorithmic problem solving and participate in coding conte
   </a>
   <a href="https://leetcode.com/u/KFft3pYArl/">
     <img src="https://img.shields.io/badge/LeetCode-KFft3pYArl-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/KFft3pYArl/">
+    <img src="https://leetcard.jacoblin.cool/KFft3pYArl?ext=heatmap&theme=dark" alt="LeetCode Stats & Heatmap" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://codeforces.com/profile/Vaishnavi12__">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Vaishnavi12__&theme=tokyonight" alt="Codeforces Stats" />
   </a>
 </p>
 
