@@ -36,5 +36,10 @@
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&theme=tokyonight" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=vsp12122008-glitch&theme=tokyonight" alt="GitHub streak">
 </p>
+
+<sub><b>Contribution graph</b></sub><br/>
+<img src="https://ghchart.rshah.org/6366f1/vsp12122008-glitch" width="100%"/>
+
+</div>
