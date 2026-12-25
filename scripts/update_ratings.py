@@ -28,10 +28,10 @@ def leetcode():
 
 def svg(title, ratings, color, note="No rated contests yet"):
     out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="sans-serif">',
-           '<rect width="800" height="260" rx="12" fill="#0d1117"/>',
-           f'<text x="24" y="32" fill="#fff" font-size="18">{title}</text>']
+           '<rect width="800" height="260" rx="12" fill="#ffffff" stroke="#d0d7de"/>',
+           f'<text x="24" y="32" fill="#1f2328" font-size="18">{title}</text>']
     if not ratings:
-        out.append(f'<text x="400" y="145" fill="#8b949e" font-size="16" text-anchor="middle">{note}</text>')
+        out.append(f'<text x="400" y="145" fill="#59636e" font-size="16" text-anchor="middle">{note}</text>')
     else:
         lo, hi = min(ratings) - 50, max(ratings) + 50
         n = len(ratings)
@@ -40,7 +40,7 @@ def svg(title, ratings, color, note="No rated contests yet"):
         out.append(f'<text x="776" y="32" fill="{color}" font-size="15" text-anchor="end">Current: {ratings[-1]} | Max: {max(ratings)}</text>')
         for v in (lo + 50, hi - 50):
             y = 220 - (v - lo) * 160 / (hi - lo)
-            out.append(f'<path d="M60 {y:.1f}H770" stroke="#30363d"/><text x="50" y="{y+4:.1f}" fill="#8b949e" font-size="12" text-anchor="end">{v}</text>')
+            out.append(f'<path d="M60 {y:.1f}H770" stroke="#d8dee4"/><text x="50" y="{y+4:.1f}" fill="#59636e" font-size="12" text-anchor="end">{v}</text>')
         line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
         out.append(f'<polyline points="{line}" fill="none" stroke="{color}" stroke-width="3"/>')
         out += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{color}"/>' for x, y in pts]
@@ -48,9 +48,9 @@ def svg(title, ratings, color, note="No rated contests yet"):
 
 os.makedirs("assets", exist_ok=True)
 failed = []
-for name, title, fn, color in [("codeforces", "Codeforces", codeforces, "#58a6ff"),
-                               ("codechef", "CodeChef", codechef, "#d2a679"),
-                               ("leetcode", "LeetCode", leetcode, "#ffa116")]:
+for name, title, fn, color in [("codeforces", "Codeforces", codeforces, "#0969da"),
+                               ("codechef", "CodeChef", codechef, "#8b5a2b"),
+                               ("leetcode", "LeetCode", leetcode, "#d97706")]:
     path = f"assets/{name}.svg"
     try:
         content = svg(f"{title} Rating", fn(), color)
